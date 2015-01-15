@@ -1,3 +1,4 @@
 Welcome to the DeeFuzzer wiki!
 
-[HowtoStreamVideo](HowtoStreamVideo)
+## FAQ
+* [How can I stream live video from webcam through Deefuzzer ?](HowtoStreamVideo)
