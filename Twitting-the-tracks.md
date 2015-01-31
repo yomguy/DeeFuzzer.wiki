@@ -8,7 +8,7 @@ Please first install some dependencies:
 ```
 
 As Twitter access requires oauth keys since 07/2010, you need to get your own access token key pair.
-Please run the dedicated script to do this from the main deefuzzer app directory::
+Please run the dedicated script to do this from the main deefuzzer app directory:
 
 ```
     python tools/get_access_token.py
@@ -19,7 +19,7 @@ Then copy/paste this code into the console and press ENTER.
 The script gives you a pair of keys: one access token key and one access token secret key.
 
 Change the ```<twitter>``` block options in your deefuzzer XML config file, giving the 2 keys.
-For example::
+For example:
 
 ```
     <twitter>
@@ -30,4 +30,4 @@ For example::
     </twitter>
 ```
 
-Your deefuzzer will now tweet for you :)
+Your DeeFuzzer will now tweet for you :)
