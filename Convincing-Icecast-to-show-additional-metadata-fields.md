@@ -1,6 +1,6 @@
-To get additional fields in your Icecast status display, you'll have to edit or creat an xXSL file.  These are usually installed in either /usr/share/icecast2/web (or similar location - see your Icecast configuration file).
+To get additional fields in your Icecast status display, you'll have to edit or create an XSL file.  These are usually installed in either /usr/share/icecast2/web (or similar location - see your Icecast configuration file).
 
-The below is a new ```status-json2.xsl``` file that exports key stream information as a JSON object.  It either uses ```artist``` and/or ```song``` fields, or auto-splits the ```title``` field automatically.  If you need to add more fields for your setup, feel free to modify to meet your needs.
+The below is a new ```status-json2.xsl``` file that exports key stream information as a JSON object.  It either uses ```artist``` and/or ```song``` fields, or auto-splits the ```title``` field automatically.  If you need to add more fields for your setup, feel free to modify to meet your needs.  It should work in all versions of Icecast above 2.0, but is untested below 2.4.0.
 
 The first copy is a bit of a run-on sentence to make sure there's no unexpected newlines or white space (which break certain JSON interpreters).  The second copy is the same code broken out for readability.  If you copy from the second version, make sure to remove any newlines and extra spaces before using in production.
 
