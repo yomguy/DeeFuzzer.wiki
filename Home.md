@@ -5,5 +5,5 @@ Welcome to the DeeFuzzer wiki!
 * [How can I stream live video from webcam through Deefuzzer?](Streaming live video from a webcam via Deefuzzer)
 * [How can I produce multiple mountpoints with one station folder?](Managing station folders)
 * [How can I tweet the track automatically?](Twitting the tracks)
-* [how can I stop the DeeFuzzer?](Stopping the daemon)
+* [How can I stop the DeeFuzzer?](Stopping the daemon)
 * [How can I control the DeeFuzzer remotely?](Controlling with OSC)
