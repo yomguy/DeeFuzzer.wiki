@@ -1,5 +1,5 @@
 Because we need the DeeFuzzer to be a very stable streaming process with multiple channel management,
-the multi-threaded implementation of DeeFuzzer instances avoids shutting down the main process with a CTRL+C.
+the multi-threaded implementation of DeeFuzzer instances avoids shutting down the main process with ```CTRL+C```.
 
 To stop an instance that you started directly on a command line, press ```CTRL+Z``` to break out of the process and pause it.  You can then use the command ```kill %1``` (or similar) to stop the process.
 
