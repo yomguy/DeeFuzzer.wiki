@@ -1,7 +1,6 @@
-Some of the DeeFuzzer function parameters can be control through the great OSC protocol and then with any OSC remote like PureDate, Monome, TouchOSC, etc...
+Some of the DeeFuzzer function parameters can be control through the great OSC protocol and then with any OSC remote like PureDate, Monome, TouchOSC, etc…
 
-The OSC server is only active if the <control><mode> tag is set up to "1"
-in the config file (see example/deefuzzer.xml).
+The OSC server is only active if the <control><mode> tag is set up to "1" in the config file (see example/deefuzzer.xml).
 
 The available parameters are:
 
